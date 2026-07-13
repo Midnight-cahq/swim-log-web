@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Swim Log">
+  <rect width="512" height="512" rx="112" fill="#007aff"/>
+  <path d="M96 310c36 0 36-24 72-24s36 24 72 24 36-24 72-24 36 24 72 24 36-24 72-24" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round"/>
+  <path d="M96 380c36 0 36-24 72-24s36 24 72 24 36-24 72-24 36 24 72 24 36-24 72-24" fill="none" stroke="#d7ecff" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="188" cy="156" r="42" fill="#ffffff"/>
+  <path d="M238 179l80 44 78-24" fill="none" stroke="#ffffff" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
